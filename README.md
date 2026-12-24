@@ -1,7 +1,7 @@
 <p align="center"><a href="README.md">English</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.de.md">Deutsch</a> | <a href="README.it.md">Italiano</a> | <a href="README.pt.md">Português</a> | <a href="README.zh.md">简体中文</a> | <a href="README.ja.md">日本語</a> | <a href="README.ru.md">Русский</a></p>
 
 <p align="center">
-  <img src="assets/icon.png" width="96" height="96" style="border-radius: 22px; box-shadow: 0 4px 14px rgba(0,0,0,0.18);" alt="Gamerio app icon" />
+  <img src="assets/icon.webp" width="96" height="96" style="border-radius: 22px; box-shadow: 0 4px 14px rgba(0,0,0,0.18);" alt="Gamerio app icon" />
 </p>
 
 <h1 align="center">Gamerio: GB Advance Games</h1>
@@ -22,12 +22,11 @@
 
 ## Features
 
-- **Gamerio:** 16-Bit Arcade Hub Rediscover classic 16-bit styled portable gaming!
-- **Key Features:** Comprehensive Retro Library: Access a diverse selection of classic arcade titles, high-velocity platformers, puzzle packs, and multi-game compilations.
 - **Responsive Touch Controls:** Enjoy highly tuned digital directional controls and action button layouts designed for precise movement, jumping, and steering.
 - **Storage-Friendly Container:** A lightweight application container built for fast loading times without consuming excessive local device storage.
 - **Smooth Performance:** Highly optimized engine integration ensures stable frame rates and crisp pixel-art visual reproduction across supported hardware.
 - **Instant Pick-Up-and-Play Action:** No complex setups or steep learning curves — Gamerio is built for effortless access.
+- Gamerio: 16-Bit Arcade Hub Rediscover classic 16-bit styled portable gaming!
 
 ## How to install
 
